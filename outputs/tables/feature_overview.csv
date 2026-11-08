@@ -1,0 +1,20 @@
+Group,Feature,Original categories,Processing
+Demographic,gender,2,Binary 0/1
+Demographic,SeniorCitizen,2,Binary 0/1
+Demographic,Partner,2,Binary 0/1
+Demographic,Dependents,2,Binary 0/1
+Account,tenure,Numeric,Standardisation
+Services,PhoneService,2,Binary 0/1
+Services,MultipleLines,3,Binary 0/1
+Services,InternetService,3,One-hot
+Services,OnlineSecurity,3,Binary 0/1
+Services,OnlineBackup,3,Binary 0/1
+Services,DeviceProtection,3,Binary 0/1
+Services,TechSupport,3,Binary 0/1
+Services,StreamingTV,3,Binary 0/1
+Services,StreamingMovies,3,Binary 0/1
+Account,Contract,3,One-hot
+Account,PaperlessBilling,2,Binary 0/1
+Account,PaymentMethod,4,One-hot
+Account,MonthlyCharges,Numeric,Standardisation
+Account,TotalCharges,Numeric,Standardisation

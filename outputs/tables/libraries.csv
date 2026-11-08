@@ -1,0 +1,10 @@
+Library,Version
+tensorflow,2.21.0
+keras,3.15.1
+scikit-learn,1.9.1
+xgboost,3.4.1
+optuna,5.0.0
+shap,0.54.1
+pandas,3.1.0
+numpy,2.5.4
+matplotlib,3.11.2

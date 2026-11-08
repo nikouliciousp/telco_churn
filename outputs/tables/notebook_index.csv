@@ -1,0 +1,6 @@
+Notebook,Content,Report section
+01_data_exploration.ipynb,Data exploration and preprocessing,3
+02_logistic_regression.ipynb,Logistic Regression and cross-validation,4
+03_neural_network.ipynb,"MLP, residual blocks, tuning and SHAP",5
+04_model_benchmarks.ipynb,Random Forest and XGBoost,6.1–6.2
+05_business_analysis.ipynb,Campaign and customer segments,6.3–6.5

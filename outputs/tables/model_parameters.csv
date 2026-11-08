@@ -1,0 +1,21 @@
+Model,Hyperparameter,Value,Search space
+Residual MLP,units,64.0,"{32, 64, 128}"
+Residual MLP,n_blocks,3.0,"{1, 2, 3}"
+Residual MLP,dropout_rate,0.2,0–0.5; step 0.1
+Residual MLP,l1,1.424999134345147e-05,1e-6–1e-3; log
+Residual MLP,l2,1.211837172901919e-06,1e-6–1e-2; log
+Residual MLP,learning_rate,0.0003283816814090789,1e-4–1e-2; log
+Residual MLP,batch_size,64.0,"{32, 64, 128}"
+Random Forest,max_depth,11.0,See notebook 04
+Random Forest,min_samples_leaf,17.0,See notebook 04
+Random Forest,max_features,0.5,See notebook 04
+Random Forest,n_estimators,500.0,See notebook 04
+XGBoost,n_estimators,300.0,See notebook 04
+XGBoost,max_depth,2.0,See notebook 04
+XGBoost,learning_rate,0.05775134535249867,See notebook 04
+XGBoost,subsample,0.624419857652388,See notebook 04
+XGBoost,colsample_bytree,0.9716560667045842,See notebook 04
+XGBoost,min_child_weight,2.0,See notebook 04
+XGBoost,reg_lambda,3.754944222580668,See notebook 04
+XGBoost,scale_pos_weight,2.768348623853211,See notebook 04
+Logistic Regression,C,0.1,"{0.01, 0.1, 1, 10, 100}"
